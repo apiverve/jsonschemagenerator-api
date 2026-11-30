@@ -56,14 +56,14 @@ class PremiumInfo {
 /// Response data for the JSON Schema Generator API.
 
 class JsonschemageneratorData {
-  String? $schema;
+  String? schema;
   String? title;
   String? type;
   JsonschemageneratorDataProperties? properties;
   List<String>? required;
 
   JsonschemageneratorData({
-    this.$schema,
+    this.schema,
     this.title,
     this.type,
     this.properties,
@@ -71,7 +71,7 @@ class JsonschemageneratorData {
   });
 
   factory JsonschemageneratorData.fromJson(Map<String, dynamic> json) => JsonschemageneratorData(
-      $schema: json['$schema'],
+      schema: json['\$schema'],
       title: json['title'],
       type: json['type'],
       properties: json['properties'] != null ? JsonschemageneratorDataProperties.fromJson(json['properties']) : null,
